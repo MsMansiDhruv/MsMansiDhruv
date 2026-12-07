@@ -130,8 +130,8 @@ When standard JVM runtimes hit their limits, I look at the execution primitives:
 <!-- OSS_PRS:START -->
 | Engine / Repository | Pull Request | Technical Scope | Status |
 | :--- | :---: | :--- | :--- |
-| **NVIDIA/cudf-spark** | [#16881](https://github.com/NVIDIA/cudf-spark/pull/16881) | Fix multithreaded read when maxNumFilesParallel is below task file count [r... | Open (In Review) · 2026-12-05 |
-| **NVIDIA/cudf-spark** | [#16939](https://github.com/NVIDIA/cudf-spark/pull/16939) | Support aggregate formatting in driverless broadcast metric assertion [redu... | Open (In Review) · 2026-12-04 |
+| **NVIDIA/cudf-spark** | [#16939](https://github.com/NVIDIA/cudf-spark/pull/16939) | Support aggregate formatting in driverless broadcast metric assertion [redu... | Open (In Review) · 2026-12-07 |
+| **NVIDIA/cudf-spark** | [#16783](https://github.com/NVIDIA/cudf-spark/pull/16783) | Support PartitioningCollection intersection and attribute normalization in... | Merged · 2026-12-07 |
 | **delta-io/delta-rs** | [#5028](https://github.com/delta-io/delta-rs/pull/5028) | feat(python): support tuple filters in write, update, and delete predicates... | Open (In Review) · 2026-12-03 |
 | **delta-io/delta-rs** | [#5126](https://github.com/delta-io/delta-rs/pull/5126) | feat(merge): use exact source keys to prune streamed MERGE scans (#5120) | Open (In Review) · 2026-12-03 |
 | **punkpeye/awesome-mcp-servers** | [#20359](https://github.com/punkpeye/awesome-mcp-servers/pull/20359) | Add MsMansiDhruv/dlt-doctor to Data Platforms 🤖🤖🤖 | Open (In Review) · 2026-11-27 |
