@@ -130,7 +130,7 @@ When standard JVM runtimes hit their limits, I look at the execution primitives:
 <!-- OSS_PRS:START -->
 | Engine / Repository | Pull Request | Technical Scope | Status |
 | :--- | :---: | :--- | :--- |
-| **apache/iceberg-python** | [#4265](https://github.com/apache/iceberg-python/pull/4265) | Fix: assert ref snapshot id requirements during snapshot expiration (#4200) | Open (In Review) · 2026-12-15 |
+| **apache/iceberg-python** | [#4265](https://github.com/apache/iceberg-python/pull/4265) | Fix: assert ref snapshot id requirements during snapshot expiration (#4200) | Open (In Review) · 2026-12-16 |
 | **delta-io/delta-rs** | [#5028](https://github.com/delta-io/delta-rs/pull/5028) | feat(python): support tuple filters in write, update, and delete predicates... | Open (In Review) · 2026-12-13 |
 | **dlt-hub/dlt** | [#4748](https://github.com/dlt-hub/dlt/pull/4748) | fix(writers): count rows instead of cells in CsvWriter.write_data | Merged · 2026-12-09 |
 | **NVIDIA/cudf-spark** | [#16939](https://github.com/NVIDIA/cudf-spark/pull/16939) | Support aggregate formatting in driverless broadcast metric assertion [redu... | Merged · 2026-12-08 |
